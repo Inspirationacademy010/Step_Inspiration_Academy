@@ -1,0 +1,125 @@
+/* Theme Variables */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --card-bg: #f4f4f4;
+  --button-bg: #007bff;
+  --button-text: #ffffff;
+  --button-hover: #0056b3;
+  --error-color: #ff4d4f;
+  --transition-speed: 0.3s;
+}
+
+[data-theme='dark'] {
+  --bg-color: #001f3f;
+  --text-color: #f5f5f5;
+  --card-bg: #001f3f;
+  --button-bg: #3399ff;
+  --button-text: #ffffff;
+  --button-hover: #1a73e8;
+  --error-color: #ff6b6b;
+}
+
+/* Layout */
+.analytics-container {
+  padding: 20px;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+/* Mode Toggle */
+.mode-toggle {
+  margin-bottom: 20px;
+}
+
+.mode-toggle label {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+/* Filter Controls */
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-controls label {
+  font-weight: 500;
+}
+
+.filter-controls input,
+.filter-controls select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: all var(--transition-speed);
+}
+
+.filter-controls button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color var(--transition-speed);
+}
+
+.filter-controls button:hover {
+  background-color: var(--button-hover);
+}
+
+/* Analytics Display */
+.analytics-results {
+  margin-top: 30px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  transition: background-color var(--transition-speed);
+}
+
+.log-entry,
+.question-block {
+  margin-bottom: 20px;
+}
+
+.step-clicks ul {
+  margin-left: 20px;
+}
+
+.error-message {
+  color: var(--error-color);
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .analytics-container {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .filter-controls input,
+  .filter-controls select {
+    width: 100%;
+  }
+
+  .filter-controls button {
+    width: 100%;
+  }
+}

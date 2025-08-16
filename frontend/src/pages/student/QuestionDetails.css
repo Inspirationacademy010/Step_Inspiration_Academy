@@ -1,0 +1,132 @@
+/* Variables for theme */
+:root {
+  --step-border-light: #ccc;
+  --step-bg-light: #f9f9f9;
+  --step-button-bg-light: #f0f0f0;
+  --step-button-hover-light: #e0e0e0;
+  --step-active-bg-light: #007bff;
+  --step-active-text-light: #fff;
+
+  --step-border-dark: #444;
+  --step-bg-dark: #1e1e1e;
+  --step-button-bg-dark: #2a2a2a;
+  --step-button-hover-dark: #3a3a3a;
+  --step-active-bg-dark: #66aaff;
+  --step-active-text-dark: #001f3f;
+}
+
+/* Light theme */
+.light-theme .question-details {
+  color: #111;
+}
+.light-theme .step-display {
+  background: var(--step-bg-light);
+  border: 1px solid var(--step-border-light);
+}
+.light-theme .step-button {
+  background: var(--step-button-bg-light);
+  border: 1px solid var(--step-border-light);
+}
+.light-theme .step-button:hover {
+  background: var(--step-button-hover-light);
+}
+.light-theme .step-button.active {
+  background: var(--step-active-bg-light);
+  color: var(--step-active-text-light);
+  border-color: var(--step-active-bg-light);
+}
+
+/* Dark theme */
+.dark-theme .question-details {
+  color: #f5f5f5;
+}
+.dark-theme .step-display {
+  background: var(--step-bg-dark);
+  border: 1px solid var(--step-border-dark);
+}
+.dark-theme .step-button {
+  background: var(--step-button-bg-dark);
+  border: 1px solid var(--step-border-dark);
+  color: #f5f5f5;
+}
+.dark-theme .step-button:hover {
+  background: var(--step-button-hover-dark);
+}
+.dark-theme .step-button.active {
+  background: var(--step-active-bg-dark);
+  color: var(--step-active-text-dark);
+  border-color: var(--step-active-bg-dark);
+}
+
+/* Common styles */
+.question-details {
+  padding: 20px;
+}
+
+.meta {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: inherit;
+}
+
+.checkmark {
+  color: green;
+}
+
+.step-section {
+  margin-top: 20px;
+}
+
+.step-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.step-button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.step-display {
+  padding: 15px;
+  border-radius: 6px;
+  text-align: left !important;
+}
+
+.hint,
+.answer {
+  margin-bottom: 15px;
+  text-align: left !important;       /* Force left alignment */
+  white-space: pre-wrap !important;  /* Preserve whitespace and line breaks */
+  display: block !important;          /* Force block display */
+  width: 100%;                       /* Take full width */
+  word-break: break-word;            /* Wrap long words if any */
+}
+
+.complete-message {
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.error {
+  color: red;
+  margin-top: 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .step-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .step-button {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,198 @@
+:root {
+  --primary: #007bff;
+  --hover: #0056b3;
+  --danger: #dc3545;
+  --success: #28a745;
+  --light-border: #cccccc;
+  --light-bg: #f9f9f9;
+  --font-color: #333;
+}
+
+[data-theme="dark"] {
+  --primary: #3399ff;
+  --hover: #1a73e8;
+  --danger: #f87171;
+  --success: #34d399;
+  --light-border: #444;
+  --light-bg: #001f4f;
+  --font-color: #eee;
+}
+/* CreateQuestion.css */
+
+/* Root styling */
+.create-question-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--light-bg);
+  border: 1px solid var(--light-border);
+  border-radius: 10px;
+  color: var(--font-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.create-question-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.gpt-label {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: normal;
+  margin-left: 0.5rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+/* Form fields */
+.question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.form-field input[type="text"],
+.form-field select,
+.form-field input[type="file"] {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--light-border);
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: var(--font-color);
+  transition: border 0.2s;
+}
+
+.form-field input[type="text"]:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Step containers */
+.step-container {
+  padding: 1rem;
+  border: 1px solid var(--light-border);
+  border-radius: 8px;
+  background-color: rgba(0,0,0,0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.step-container h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.step-container label {
+  margin-top: 0.5rem;
+}
+
+/* Add step button */
+.add-step-btn {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.add-step-btn:hover {
+  background-color: var(--hover);
+}
+
+/* Submit button */
+button[type="submit"] {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--hover);
+}
+
+button[disabled] {
+  background-color: var(--light-border);
+  cursor: not-allowed;
+}
+
+/* Message */
+.message {
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.message p {
+  margin: 0;
+}
+
+/* Status colors */
+.message:contains('❌') {
+  color: var(--danger);
+}
+
+.message:contains('✅') {
+  color: var(--success);
+}
+
+/* ReactQuill editor adjustments */
+.ql-container {
+  border-radius: 6px;
+  min-height: 120px;
+  font-size: 1rem;
+  color: var(--font-color);
+}
+
+.ql-toolbar {
+  border-radius: 6px 6px 0 0;
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .create-question-container {
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .form-field input,
+[data-theme="dark"] .form-field select {
+  background-color: #001f4f;
+  border: 1px solid var(--light-border);
+  color: var(--font-color);
+}
+
+[data-theme="dark"] .step-container {
+  background-color: #002b70;
+}
